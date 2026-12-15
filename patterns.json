@@ -1,0 +1,655 @@
+{
+  "name": "Chinese Seamless Patterns",
+  "version": "1.0.0",
+  "license": "CC BY 4.0",
+  "size_px": 4000,
+  "tileable": true,
+  "generated_with": "factory/svg_patterns.py (procedural vector, no AI image generation)",
+  "palettes": {
+    "porcelain": {
+      "name": "Porcelain Blue",
+      "background": "#F5F7F8",
+      "primary": "#4C6E8C",
+      "dark": "#1F3346",
+      "light": "#B7C9D6"
+    },
+    "cinnabar": {
+      "name": "Cinnabar Red",
+      "background": "#FBF2EC",
+      "primary": "#B03A2E",
+      "dark": "#6E1F1A",
+      "light": "#E7C3AE"
+    },
+    "ink": {
+      "name": "Ink Wash",
+      "background": "#F8F7F4",
+      "primary": "#1B1B1B",
+      "dark": "#4B4A46",
+      "light": "#CFCEC6"
+    },
+    "sand": {
+      "name": "Sand & Clay",
+      "background": "#F7F0E4",
+      "primary": "#B08968",
+      "dark": "#6B4F3A",
+      "light": "#E2CDB0"
+    },
+    "indigo": {
+      "name": "Indigo",
+      "background": "#F2F4F8",
+      "primary": "#2F4B7C",
+      "dark": "#16233F",
+      "light": "#AFC0DC"
+    },
+    "jade": {
+      "name": "Jade Green",
+      "background": "#F1F6F2",
+      "primary": "#3F7D62",
+      "dark": "#1E4A38",
+      "light": "#BFD8C6"
+    },
+    "ochre": {
+      "name": "Ochre Gold",
+      "background": "#FBF6EA",
+      "primary": "#C1873B",
+      "dark": "#7A4E1D",
+      "light": "#E8D3A8"
+    },
+    "rose": {
+      "name": "Rose Clay",
+      "background": "#FBF1F3",
+      "primary": "#B5586B",
+      "dark": "#6E2B3B",
+      "light": "#E8C5CE"
+    }
+  },
+  "motifs": [
+    {
+      "id": "dots",
+      "name": "Stippled Dots",
+      "description": "Hand-placed dot field with varied dot sizes, evoking traditional paste-resist dyeing."
+    },
+    {
+      "id": "stripes",
+      "name": "Layered Stripes",
+      "description": "Diagonal bands in alternating weights, in three tones of the palette."
+    },
+    {
+      "id": "scales",
+      "name": "Fish Scales",
+      "description": "Overlapping semicircle scales, a classic motif found on bronzes and ceramics."
+    },
+    {
+      "id": "arches",
+      "name": "Arched Gates",
+      "description": "Repeating round-headed arches with stepped pillars."
+    },
+    {
+      "id": "hex",
+      "name": "Hex Lattice",
+      "description": "Hexagonal trellis with nested hexagons and a centre dot."
+    },
+    {
+      "id": "shippo",
+      "name": "Shippo Seven Treasures",
+      "description": "Interlocking circles forming the classic shippo (seven treasures) pattern."
+    },
+    {
+      "id": "octagram",
+      "name": "Octagram Windows",
+      "description": "Square frames with eight-pointed star lines, from traditional window lattice."
+    },
+    {
+      "id": "meander",
+      "name": "Key Fret Meander",
+      "description": "Square spiral key-fret (hui-wen) repeated on a fine ruled ground."
+    },
+    {
+      "id": "coin",
+      "name": "Linked Coins",
+      "description": "Ancient round coins with square holes, the lianqian (linked coin) motif."
+    },
+    {
+      "id": "wave",
+      "name": "Seigaiha Waves",
+      "description": "Concentric overlapping wave fans in the seigaiha manner."
+    },
+    {
+      "id": "grid",
+      "name": "Rounded Tiles",
+      "description": "Rounded square tiles in a three-colour checker rhythm."
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond Trellis",
+      "description": "Diagonal lattice with small solid diamonds at the intersections."
+    },
+    {
+      "id": "crackle",
+      "name": "Ice Crackle",
+      "description": "Jittered grid with branching fracture lines, after ge-ware crackle glaze."
+    }
+  ],
+  "files": [
+    {
+      "file": "patterns/porcelain-dots.svg",
+      "palette": "porcelain",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/porcelain-stripes.svg",
+      "palette": "porcelain",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/porcelain-scales.svg",
+      "palette": "porcelain",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/porcelain-arches.svg",
+      "palette": "porcelain",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/porcelain-hex.svg",
+      "palette": "porcelain",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/porcelain-shippo.svg",
+      "palette": "porcelain",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/porcelain-octagram.svg",
+      "palette": "porcelain",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/porcelain-meander.svg",
+      "palette": "porcelain",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/porcelain-coin.svg",
+      "palette": "porcelain",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/porcelain-wave.svg",
+      "palette": "porcelain",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/porcelain-grid.svg",
+      "palette": "porcelain",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/porcelain-diamond.svg",
+      "palette": "porcelain",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/porcelain-crackle.svg",
+      "palette": "porcelain",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/cinnabar-dots.svg",
+      "palette": "cinnabar",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/cinnabar-stripes.svg",
+      "palette": "cinnabar",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/cinnabar-scales.svg",
+      "palette": "cinnabar",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/cinnabar-arches.svg",
+      "palette": "cinnabar",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/cinnabar-hex.svg",
+      "palette": "cinnabar",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/cinnabar-shippo.svg",
+      "palette": "cinnabar",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/cinnabar-octagram.svg",
+      "palette": "cinnabar",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/cinnabar-meander.svg",
+      "palette": "cinnabar",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/cinnabar-coin.svg",
+      "palette": "cinnabar",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/cinnabar-wave.svg",
+      "palette": "cinnabar",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/cinnabar-grid.svg",
+      "palette": "cinnabar",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/cinnabar-diamond.svg",
+      "palette": "cinnabar",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/cinnabar-crackle.svg",
+      "palette": "cinnabar",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/ink-dots.svg",
+      "palette": "ink",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/ink-stripes.svg",
+      "palette": "ink",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/ink-scales.svg",
+      "palette": "ink",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/ink-arches.svg",
+      "palette": "ink",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/ink-hex.svg",
+      "palette": "ink",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/ink-shippo.svg",
+      "palette": "ink",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/ink-octagram.svg",
+      "palette": "ink",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/ink-meander.svg",
+      "palette": "ink",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/ink-coin.svg",
+      "palette": "ink",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/ink-wave.svg",
+      "palette": "ink",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/ink-grid.svg",
+      "palette": "ink",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/ink-diamond.svg",
+      "palette": "ink",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/ink-crackle.svg",
+      "palette": "ink",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/sand-dots.svg",
+      "palette": "sand",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/sand-stripes.svg",
+      "palette": "sand",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/sand-scales.svg",
+      "palette": "sand",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/sand-arches.svg",
+      "palette": "sand",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/sand-hex.svg",
+      "palette": "sand",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/sand-shippo.svg",
+      "palette": "sand",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/sand-octagram.svg",
+      "palette": "sand",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/sand-meander.svg",
+      "palette": "sand",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/sand-coin.svg",
+      "palette": "sand",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/sand-wave.svg",
+      "palette": "sand",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/sand-grid.svg",
+      "palette": "sand",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/sand-diamond.svg",
+      "palette": "sand",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/sand-crackle.svg",
+      "palette": "sand",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/indigo-dots.svg",
+      "palette": "indigo",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/indigo-stripes.svg",
+      "palette": "indigo",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/indigo-scales.svg",
+      "palette": "indigo",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/indigo-arches.svg",
+      "palette": "indigo",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/indigo-hex.svg",
+      "palette": "indigo",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/indigo-shippo.svg",
+      "palette": "indigo",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/indigo-octagram.svg",
+      "palette": "indigo",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/indigo-meander.svg",
+      "palette": "indigo",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/indigo-coin.svg",
+      "palette": "indigo",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/indigo-wave.svg",
+      "palette": "indigo",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/indigo-grid.svg",
+      "palette": "indigo",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/indigo-diamond.svg",
+      "palette": "indigo",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/indigo-crackle.svg",
+      "palette": "indigo",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/jade-dots.svg",
+      "palette": "jade",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/jade-stripes.svg",
+      "palette": "jade",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/jade-scales.svg",
+      "palette": "jade",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/jade-arches.svg",
+      "palette": "jade",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/jade-hex.svg",
+      "palette": "jade",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/jade-shippo.svg",
+      "palette": "jade",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/jade-octagram.svg",
+      "palette": "jade",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/jade-meander.svg",
+      "palette": "jade",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/jade-coin.svg",
+      "palette": "jade",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/jade-wave.svg",
+      "palette": "jade",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/jade-grid.svg",
+      "palette": "jade",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/jade-diamond.svg",
+      "palette": "jade",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/jade-crackle.svg",
+      "palette": "jade",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/ochre-dots.svg",
+      "palette": "ochre",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/ochre-stripes.svg",
+      "palette": "ochre",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/ochre-scales.svg",
+      "palette": "ochre",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/ochre-arches.svg",
+      "palette": "ochre",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/ochre-hex.svg",
+      "palette": "ochre",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/ochre-shippo.svg",
+      "palette": "ochre",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/ochre-octagram.svg",
+      "palette": "ochre",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/ochre-meander.svg",
+      "palette": "ochre",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/ochre-coin.svg",
+      "palette": "ochre",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/ochre-wave.svg",
+      "palette": "ochre",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/ochre-grid.svg",
+      "palette": "ochre",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/ochre-diamond.svg",
+      "palette": "ochre",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/ochre-crackle.svg",
+      "palette": "ochre",
+      "motif": "crackle"
+    },
+    {
+      "file": "patterns/rose-dots.svg",
+      "palette": "rose",
+      "motif": "dots"
+    },
+    {
+      "file": "patterns/rose-stripes.svg",
+      "palette": "rose",
+      "motif": "stripes"
+    },
+    {
+      "file": "patterns/rose-scales.svg",
+      "palette": "rose",
+      "motif": "scales"
+    },
+    {
+      "file": "patterns/rose-arches.svg",
+      "palette": "rose",
+      "motif": "arches"
+    },
+    {
+      "file": "patterns/rose-hex.svg",
+      "palette": "rose",
+      "motif": "hex"
+    },
+    {
+      "file": "patterns/rose-shippo.svg",
+      "palette": "rose",
+      "motif": "shippo"
+    },
+    {
+      "file": "patterns/rose-octagram.svg",
+      "palette": "rose",
+      "motif": "octagram"
+    },
+    {
+      "file": "patterns/rose-meander.svg",
+      "palette": "rose",
+      "motif": "meander"
+    },
+    {
+      "file": "patterns/rose-coin.svg",
+      "palette": "rose",
+      "motif": "coin"
+    },
+    {
+      "file": "patterns/rose-wave.svg",
+      "palette": "rose",
+      "motif": "wave"
+    },
+    {
+      "file": "patterns/rose-grid.svg",
+      "palette": "rose",
+      "motif": "grid"
+    },
+    {
+      "file": "patterns/rose-diamond.svg",
+      "palette": "rose",
+      "motif": "diamond"
+    },
+    {
+      "file": "patterns/rose-crackle.svg",
+      "palette": "rose",
+      "motif": "crackle"
+    }
+  ]
+}
